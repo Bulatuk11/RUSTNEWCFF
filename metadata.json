@@ -1,0 +1,6 @@
+{
+  "name": "IRONFALL: Survival Multiplayer",
+  "description": "Полноценная 3D мультиплеерная survival FPS игра от первого лица с открытым процедурным миром, добычей ресурсов, строительством баз, рейдами, крафтом и NPC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
